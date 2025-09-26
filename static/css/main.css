@@ -1,0 +1,198 @@
+#formIndex {
+    justify-content: center;
+    width: 90%;
+    margin: auto;
+}
+
+#formAdd {
+    justify-content: center;
+    width: 60%;
+    margin: auto;
+}
+
+body {
+    background-image: url("../imag/img1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+     /*overflow: hidden; elimina scroll si no lo necesitas */
+}
+
+body.login-bg {
+    background-image: url("../imag/login.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+body.menu-bg {
+    background-image: url("../imag/menu.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+    position: fixed; /* aqui use el fixed para cubrir toda la ventana mejor*/
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo negro con 50% de opacidad */
+    z-index: -1; /* Asegura que la capa esté detrás del contenido */
+}
+
+/* Estilos para el encabezado */
+h1 {
+    font-size: 3rem; /* Ajusta eñ tamaño de la fuente¨*/
+    color: #ffffff; /* Color blanco para el encabezado */
+    text-align: center;
+    margin-top: 50px;
+}
+
+h2 {
+    font-size: 3rem; /* Ajusta eñ tamaño de la fuente¨*/
+    color: #ffffff; /* Color blanco para el encabezado */
+}
+
+h3 {
+    color: #ffffff;
+}
+
+/* Estilos para la sección de información */
+.info-section {
+    margin: 50px 20px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo blanco con opacidad */
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Sombra suave */
+}
+
+/* Estilos para el botón */
+.btn-success {
+    background-color: #28a745; /* Color de fondo del botón */
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #218838; /* Color de fondo al pasar el mouse */
+}
+
+/* Estilos para el pie de página */
+.footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff; /* Color blanco para el texto del pie de página */
+}
+
+.form-label {
+    color: #ffffff; /* Color blanco para los nombres */
+}
+
+.form-text {
+    color: #ffffff; /* Color blanco para el texto de ayuda */
+} 
+
+.cancha-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    margin: 20px;
+    transition: transform 0.2s;
+}
+.cancha-btn:hover {
+    transform: scale(1.05);
+}
+.cancha-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    gap: 40px;
+}
+
+
+.container-flex {
+    display: flex;
+    min-height: 80vh;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-left: 300px; /* Ajusta este valor según lo que necesites */
+}
+.form-section {
+    flex: 1;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(255,255,255,0.3);
+    padding: 32px 32px 24px 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-section h3,
+.form-section form {
+    width: 100%;
+    text-align: center;
+}
+.img-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.cancha1-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cancha1-bg{
+    background-image: url("../imag/bgCancha1.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cancha2-bg{
+    background-image: url("../imag/bgCancha2.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cancha3-bg{
+    background-image: url("../imag/bgCancha3.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.admin-bg {
+    background-image: url("../imag/admin.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
